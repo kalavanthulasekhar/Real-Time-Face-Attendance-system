@@ -2,10 +2,6 @@
 
 A desktop application for registering students, training a face-recognition model, and recording attendance to Excel. It is implemented in Python with Tkinter, OpenCV, and a hybrid Local Binary Patterns (LBP) and PCA (Eigenfaces) recognition approach.
 
-**Live app:** [Add live application URL here]()
-
-> **Project status:** This is a local academic/prototype application. Face recognition can make mistakes and should not be treated as the sole authority for attendance or identity decisions.
-
 ## Features
 
 - Dashboard-style interface that groups enrollment, training, attendance, and record tools.
